@@ -51,7 +51,7 @@ Model, **görülmemiş test verileri üzerinde %90.72 doğruluk** (accuracy) eld
 - **Loss Function**: Binary Crossentropy
 - **Callback’ler**: EarlyStopping, ReduceLROnPlateau
 
-Tüm teknik açıklamalar ve kod yorumları, Jupyter Notebook hücrelerinde **Markdown formatında** detaylı şekilde sunulmuştur.
+Tüm teknik açıklamalar ve kod yorumları, Notebook hücrelerinde **Markdown formatında** detaylı şekilde sunulmuştur.
 
 ---
 
